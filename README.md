@@ -1,9 +1,9 @@
 # Matplotlib
 
-Phase 1: Introduction 
- -
-    What is Matplotlib?
+### Introduction 
+ -         
+     What is Matplotlib?
 
-    Pyplot
+  -  Pyplot
 
-    Figure and Axes
+- Figure and Axes
