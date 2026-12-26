@@ -1,4 +1,6 @@
 # Matplotlib
+ 
+ Topics - https://docs.google.com/document/d/1fayUGEMXWstsTdNmIHPJQQKg--uft7FNVSVo-ytks68/edit?usp=sharing
 
 ### Introduction 
  -         
@@ -7,3 +9,21 @@
   -  Pyplot
 
 - Figure and Axes
+- plt.show()
+- plt.figure()
+- plt.axes()
+
+### Plot
+
+- Line Plot (plt.plot())
+- Adding Multiple Lines
+- Bar Chart (plt.bar())
+- Horizontal Bar Chart (plt.barh())
+- Scatter Plot (plt.scatter())
+- Pie Chart (plt.pie())
+- Stem Plot (plt.stem())
+- Step Plot (plt.step())
+- Histogram (plt.hist())
+- Box Plot (plt.boxplot)
+- Histogram (plt.hist())
+- Box Plot (plt.boxplot())
