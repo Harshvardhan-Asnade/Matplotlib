@@ -3,11 +3,8 @@
  Topics - https://docs.google.com/document/d/1fayUGEMXWstsTdNmIHPJQQKg--uft7FNVSVo-ytks68/edit?usp=sharing
 
 ### Introduction 
- -         
-     What is Matplotlib?
-
-  -  Pyplot
-
+- What is Matplotlib?
+- Pyplot
 - Figure and Axes
 - plt.show()
 - plt.figure()
@@ -27,3 +24,4 @@
 - Box Plot (plt.boxplot)
 - Histogram (plt.hist())
 - Box Plot (plt.boxplot())
+- Violin Plot (plt.violinplot())
