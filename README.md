@@ -25,3 +25,5 @@
 - Histogram (plt.hist())
 - Box Plot (plt.boxplot())
 - Violin Plot (plt.violinplot())
+- Error Bar Plot (plt.errorbar())
+
