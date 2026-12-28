@@ -27,3 +27,4 @@
 - Violin Plot (plt.violinplot())
 - Error Bar Plot (plt.errorbar())
 - Stack Plot (plt.stackplot())
+- Area Plot (plt.fill_between())
