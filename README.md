@@ -28,3 +28,17 @@
 - Error Bar Plot (plt.errorbar())
 - Stack Plot (plt.stackplot())
 - Area Plot (plt.fill_between())
+
+
+###  Plot Customization
+- plt.title()
+- X-axis Labels
+- Y-axis Labels
+- Line Styles
+- Markers
+- Legends
+- plt.figure
+- Axis Ticks
+- xlim() and ylim()
+- Adding Text 
+- Adding Annotations 
