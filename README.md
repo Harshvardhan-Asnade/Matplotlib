@@ -42,3 +42,10 @@
 - xlim() and ylim()
 - Adding Text 
 - Adding Annotations 
+
+
+### Plotting
+- Figure
+- Subplots (plt.subplot())
+- Subplots (plt.subplots())
+
