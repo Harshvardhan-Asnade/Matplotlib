@@ -26,4 +26,4 @@
 - Box Plot (plt.boxplot())
 - Violin Plot (plt.violinplot())
 - Error Bar Plot (plt.errorbar())
-
+- Stack Plot (plt.stackplot())
