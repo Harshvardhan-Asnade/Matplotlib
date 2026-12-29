@@ -80,3 +80,12 @@
 
 
 
+#### ADV
+- Matplotlib Object-Oriented Approach
+- Figure and Axes Objects
+- Creating Reusable Plot Functions
+- Different Plot Styles
+- Saving Figures (plt.savefig())
+- Exporting PNG, JPG, PDF and SVG
+
+
