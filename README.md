@@ -55,5 +55,16 @@
 - Twin Axes
 - Secondary Axis
 
+### Images & Visualization
+- plt.imshow()
+- Colormaps
+- Colorbars
+- Heatmaps
+- Contour Plots
+- Contour Filled Plots
 
+### 3D PLottting
+- 3D Line Plot
+- 3D Scatter Plot
+- 3D Surface Plot
 
