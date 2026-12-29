@@ -91,6 +91,9 @@
 #### Matplotlib for AI/ML. 
 - Visualizing Dataset Distributions
 - Feature Distribution
+### Project - Visualising Data of Netflix 
+<img width="522" height="378" alt="f24d144e354b5d9e036e051a6aecadb6fbf95bf5ec19edc734614698cad57f65" src="https://github.com/user-attachments/assets/a5c665ce-f57c-4e63-b892-b855294560c1" />
+<img width="776" height="596" alt="c1d2790ead7b261db006efe01e70121fbb1c98d76d025184c99d59b035be3cdc" src="https://github.com/user-attachments/assets/b9834c10-70ea-469a-bed7-d3b9d2e37c73" />
 
 ### not done yet 
 - Correlation Visualization
