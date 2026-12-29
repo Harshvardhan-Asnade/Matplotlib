@@ -48,4 +48,12 @@
 - Figure
 - Subplots (plt.subplot())
 - Subplots (plt.subplots())
+- Sharing X and Y Axes
+- Adjusting Plot Spacing
+- Figure Layout
+- GridSpec
+- Twin Axes
+- Secondary Axis
+
+
 
