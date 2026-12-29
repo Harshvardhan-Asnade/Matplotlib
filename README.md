@@ -88,4 +88,21 @@
 - Saving Figures (plt.savefig())
 - Exporting PNG, JPG, PDF and SVG
 
+#### Matplotlib for AI/ML. 
+- Visualizing Dataset Distributions
+- Feature Distribution
+
+### not done yet 
+- Correlation Visualization
+- Training Loss Curves
+- Training Accuracy Curves
+- Training vs Validation Performance
+- Overfitting and Underfitting Visualization
+- Confusion Matrix Visualization
+- ROC Curve
+- Precision-Recall Curve
+- Model Prediction Visualization
+- Feature Importance Visualization
+
+
 
