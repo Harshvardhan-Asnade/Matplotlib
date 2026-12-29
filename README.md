@@ -68,3 +68,15 @@
 - 3D Scatter Plot
 - 3D Surface Plot
 
+### Matplotlib with Numpy and Pandas 
+- Plotting NumPy Arrays
+- Plotting Pandas Series
+- Plotting Pandas DataFrames
+- Visualizing CSV Datasets
+- Handling Missing Values in Plots
+- Comparing Multiple Dataset Columns
+- Time Series Visualization
+- Customizing DataFrame Plots
+
+
+
